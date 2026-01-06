@@ -15,10 +15,10 @@ from src.ui import (
 
 def main():
     """Função principal que orquestra a aplicação Streamlit."""
-    st.set_page_config(page_title="Rondoninha Church | Leitura", page_icon="✝️", layout="wide")
+    st.set_page_config(page_title="AD Bandeira | Leitura", page_icon="✝️", layout="wide")
     apply_styles()
     st.markdown(
-        '<div class="main-header">✝️ Rondoninha Church: Leitura Bíblica</div>',
+        '<div class="main-header">✝️ AD Bandeira: Leitura Bíblica</div>',
         unsafe_allow_html=True,
     )
 

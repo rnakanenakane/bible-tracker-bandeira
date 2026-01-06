@@ -98,7 +98,7 @@ def render_sidebar(user: Usuario) -> tuple[str, bool]:
         )
         st.divider()
         logout_clicked = st.button("Sair")
-        st.caption("Rondoninha Church © 2026")
+        st.caption("Nakane © 2026")
     return pagina, logout_clicked
 
 
